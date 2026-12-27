@@ -1,4 +1,8 @@
 /*
+ * Video YouTube (Short): https://youtube.com/shorts/GVqS-ihHuK8
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+/*
  * Router Restart Sendiri Saat Hang — ESP32 + relay 1 channel
  * + buzzer + OLED.
  *
