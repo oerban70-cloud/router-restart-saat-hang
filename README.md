@@ -8,7 +8,7 @@ router, mengecek koneksi tiap 30 detik, dan bila gagal
 router selama 10 detik. Router boot ulang, WiFi kembali
 tanpa ada orang di rumah.
 
-Video YouTube (Short): link menyusul setelah upload
+Video YouTube (Short): https://youtube.com/shorts/GVqS-ihHuK8
 Channel: Sagalana — https://www.youtube.com/@sagalana8347
 
 ## Cara kerja
