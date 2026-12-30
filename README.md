@@ -9,6 +9,7 @@ router selama 10 detik. Router boot ulang, WiFi kembali
 tanpa ada orang di rumah.
 
 Video YouTube (Short): https://youtube.com/shorts/GVqS-ihHuK8
+Video tutorial lengkap: https://www.youtube.com/watch?v=Bwxc54-v-nE
 Channel: Sagalana — https://www.youtube.com/@sagalana8347
 
 ## Cara kerja
